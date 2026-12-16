@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Desbloqueo de la Terminal](guia/assets/banner-es.jpg)](https://inematds.github.io/desbloqueio-do-terminal/guia/es/)
+[![Desbloqueo de la Terminal](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-desbloqueio-do-terminal/guia/es/)
 
 ## Qué es
 
@@ -10,7 +10,7 @@ Ya usas ChatGPT y Claude, pero nada funciona solo: todo espera a que abras el ch
 
 ## 📖 Guía de uso
 
-Guía completa (página explicativa): **https://inematds.github.io/desbloqueio-do-terminal/guia/es/**
+Guía completa (página explicativa): **https://linnoff88-dev.github.io/arckhe-desbloqueio-do-terminal/guia/es/**
 
 ## Pedido para pegar en tu IA
 

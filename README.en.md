@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Unlocking the Terminal](guia/assets/banner-en.jpg)](https://inematds.github.io/desbloqueio-do-terminal/guia/en/)
+[![Unlocking the Terminal](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-desbloqueio-do-terminal/guia/en/)
 
 ## What it is
 
@@ -10,7 +10,7 @@ You already use ChatGPT and Claude, but nothing runs on its own: everything wait
 
 ## 📖 User guide
 
-Full guide (explainer page): **https://inematds.github.io/desbloqueio-do-terminal/guia/en/**
+Full guide (explainer page): **https://linnoff88-dev.github.io/arckhe-desbloqueio-do-terminal/guia/en/**
 
 ## Prompt to paste into your AI
 

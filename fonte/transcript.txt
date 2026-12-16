@@ -8,7 +8,7 @@ o chat, mas isso não torna ele automático, independente.
 Eu preciso levar isso para meus sistemas de automação
 e para isso eu tenho que migrar do chat para o terminal
 e do terminal para os sistemas agênticos.
-Se você não entendeu isso, olha no Inema Club,
+Se você não entendeu isso, olha no ARCKHÉ AI Club,
 tem conteúdo para isso.
 Talvez está muito difícil porque você tem um bloqueio
 de entender isso.

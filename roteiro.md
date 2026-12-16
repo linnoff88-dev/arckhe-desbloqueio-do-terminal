@@ -2,12 +2,12 @@
 
 Fonte: fala do Nei (`fonte/transcript.txt`, 83 s, gravada após a imersão com executivos).
 
-## CHAMADA (regras/chamada.md do inema-design)
+## CHAMADA (regras/chamada.md do arckhe-design)
 
 - **Dor/desejo de quem vê:** você já usa ChatGPT e Claude, mas nada roda sozinho. Continua tudo dependendo de você abrir o chat.
 - **Método:** Desbloqueio do Terminal (chat, terminal, agentes).
 - **Título (não é inventário):** "Você usa IA no chat. Por que nada roda sozinho?"
-- **CTA:** pergunta de verdade + "grátis no inema.club, direto na internet". Sem pedir palavra ou link.
+- **CTA:** pergunta de verdade + "grátis no arckhe, direto na internet". Sem pedir palavra ou link.
 
 ## Fala
 
@@ -17,7 +17,7 @@ Quem quer que a IA rode dentro dos seus sistemas, de forma automática e indepen
 
 Esse é o Desbloqueio do Terminal. E quem entender isso primeiro, empresário ou executivo, vai explodir com a inteligência artificial. Foi o que ficou claro para mim na imersão deste fim de semana, com executivos do Brasil inteiro.
 
-Se isso ainda parece difícil, quase sempre é só um bloqueio de entendimento, não de capacidade. Tem conteúdo para destravar, grátis, no inema.club, direto na internet.
+Se isso ainda parece difícil, quase sempre é só um bloqueio de entendimento, não de capacidade. Tem conteúdo para destravar, grátis, no arckhe, direto na internet.
 
 E se você quer ajuda para abrir esse caminho, a imersão existe para isso: são 40 anos de experiência em tecnologia, gestão de negócios e gestão de pessoas, aplicados ao seu caso.
 
@@ -29,7 +29,7 @@ Que 2027 seja um ano de fartura para muita gente. Um abraço.
 2. Trilha de 3 degraus: **Chat → Terminal → Agentes** (o degrau do meio destacado).
 3. Sistemas de automação ligados ao terminal (peças encaixando).
 4. Cartão "bloqueio de entender, não de capacidade".
-5. Fecho INEMA.CLUB + imersão.
+5. Fecho ARCKHÉ AI + imersão.
 
 ## Pendência de verificação
 
